@@ -1,6 +1,7 @@
 # Wiki content
 
-- [Home](./Introduction-to-Azure-Region-Selection-Toolkit)
+- [Home](./Home)
+- [Introduction to Azure Region Selection Toolkit](./Introduction-to-Azure-Region-Selection-Toolkit)
 - [What's New](./WhatsNew)
 - [Getting Started](./Setup-and-Prerequisites)
 - [How to Use the Region Selection Toolkit](./Step-by-Step-Guide)
